@@ -164,7 +164,7 @@ Soldering the LEDs at the correct depth is tricky. It was done by putting the ba
 
 The perfboard is mounted inside the case behind the front panel badge with small M2 x 10mm self-tapping plastic screws. The standoffs for the screws are at exactly the right depth for the LEDs and the button tops. The screw thickness must match the screw holes in the plastic, or else they will split the standoffs open.
 
-The badge is affixed with two very small squares of [Alien Tape](https://www.amazon.com/dp/B083C5WXWV). The two rectangular gaps are where the Alien Tape goes, and the two round gaps are where the tops of the long-neck push buttons touch the front of the badge.
+The badge is affixed with two very small squares of [Alien Tape](https://www.amazon.com/dp/B083C5WXWV). The two rectangular gaps are where the Alien Tape goes, and the two round gaps are where the tops of the long-neck push buttons touch the back side of the badge.
 
 It's important to use very small pieces of Alien Tape, because it is very strong, and because the badge still needs to move a little bit to actuate the buttons. The badge should be able to rock up and down. The Alien Tape squares are the fulcrum of its rocking motion. Pressing the top or the bottom of the badge should click the corresponding pushbutton on the LED controller.
 
